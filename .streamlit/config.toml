@@ -1,0 +1,16 @@
+# Universidad de La Laguna - Escuela Superior de Ingeniería y Tecnología
+# Grado en Ingeniería Informática - Sistemas Inteligentes - Curso: 4o
+# Autores: Candela, Andrés y Érika
+#
+# Fixes the light theme. Without this file, a browser in dark mode shows light
+# text on the cream panels. It must be at .streamlit/config.toml in the repository root.
+[theme]
+base = "light"
+primaryColor = "#8c5a3c"
+backgroundColor = "#fff9f0"
+secondaryBackgroundColor = "#f3e6d3"
+textColor = "#3b2a20"
+font = "serif"
+
+[browser]
+gatherUsageStats = false
